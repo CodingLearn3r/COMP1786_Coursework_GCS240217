@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Event Manager</string>
+    <string name="btnText">+</string>
+    <string name="btnSave">Save Event</string>
+    <string name="btnUpdate">Update Event</string>
+    <string name="addEventTitle">Add New Event</string>
+    <string name="editEventTitle">Edit Event</string>
+    <string name="eventNameHint">Event Name *</string>
+    <string name="descriptionHint">Description (Optional)</string>
+    <string name="locationHint">Location *</string>
+    <string name="dateHint">Date (DD/MM/YYYY) *</string>
+    <string name="organiserHint">Organiser *</string>
+    <string name="typeHint">Event Type *</string>
+    <string name="statusHint">Event Status *</string>
+    <string name="contactEmailHint">Contact Email (Optional)</string>
+    <string name="contactPhoneHint">Contact Phone (Optional)</string>
+    <string name="editEvent">Edit Event</string>
+    <string name="deleteEvent">Delete Event</string>
+    <string name="confirmDelete">Are you sure you want to delete this event?</string>
+    <string name="emptyEvents">No events added yet.\nTap \'+\' to create one!</string>
+    <string name="confirmDetailsTitle">Confirm Event Details</string>
+    <string name="confirmDetailsSubtitle">Please review the event information before saving:</string>
+    <string name="btnConfirmSave">Confirm &amp; Save</string>
+    <string name="btnEditDetails">Edit Details</string>
+    <string name="errEventNameRequired">Please enter the event name</string>
+    <string name="errDateRequired">Please enter the event date</string>
+    <string name="errDateFormatInvalid">Date must be in DD/MM/YYYY format</string>
+    <string name="errLocationRequired">Please enter the event location</string>
+    <string name="errOrganiserRequired">Please enter the organiser name</string>
+    <string name="errEmailInvalid">Please enter a valid email address</string>
+    <string name="errPhoneInvalid">Please enter a valid phone number</string>
+    <string name="errDuplicateEvent">An event with this name and date already exists</string>
+
+    <!-- Sessions Strings -->
+    <string name="addSessionTitle">Add New Session</string>
+    <string name="editSessionTitle">Edit Session</string>
+    <string name="sessionNameHint">Session Name *</string>
+    <string name="sessionTimeHint">Session Time *</string>
+    <string name="speakerHint">Speaker (Optional)</string>
+    <string name="roomHint">Room (Optional)</string>
+    <string name="sessionTypeHint">Session Type *</string>
+    <string name="emptySessions">No sessions added yet.\nTap \'+\' to create one!</string>
+    <string name="deleteSession">Delete Session</string>
+    <string name="confirmDeleteSession">Are you sure you want to delete this session?</string>
+    <string name="errSessionNameRequired">Please enter the session name</string>
+    <string name="errSessionTimeRequired">Please enter/select the session time</string>
+    <string name="sessionsCountLabel">Sessions: %d</string>
+    <string name="btnSaveSession">Save Session</string>
+    <string name="btnUpdateSession">Update Session</string>
+    <string name="eventDetailsHeader">Event Details</string>
+    <string name="sessionsHeader">Sessions List</string>
+    <string name="btnBackToEvents">← Back to Events</string>
+
+    <!-- Search & Advanced Search Strings -->
+    <string name="searchEventsHint">Search name or description...</string>
+    <string name="searchSessionsHint">Search sessions by name or description...</string>
+    <string name="btnFilter">Filter</string>
+    <string name="advancedSearchTitle">Advanced Search Filter</string>
+    <string name="advancedSearchSubtitle">Filter events by date and/or organiser:</string>
+    <string name="filterDateHint">Filter by Date (DD/MM/YYYY)</string>
+    <string name="filterOrganiserHint">Filter by Organiser</string>
+    <string name="btnApplyFilter">Apply Filter</string>
+    <string name="btnClearFilter">Clear Filter</string>
+    <string name="noSearchEventsFound">No matching events found.</string>
+    <string name="noSearchSessionsFound">No matching sessions found.</string>
+
+    <!-- Cloud Sync Strings -->
+    <string name="menuCloudUpload">Upload to Cloud</string>
+    <string name="uploadingToCloud">Uploading events to cloud...</string>
+    <string name="uploadSuccess">All events successfully synchronized to cloud!</string>
+    <string name="uploadFailed">Cloud sync failed. Please try again.</string>
+    <string name="noNetworkAvailable">No internet connection available. Please check your network.</string>
+</resources>
